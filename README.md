@@ -13,4 +13,4 @@ Estudante de Licenciatura em Matemática na USP, em transição para desenvolvim
 
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/rodrigo-nakata-73727570/
-- E-mail: rodrigoyuutanakatad2000@gmail.com
+- E-mail: rodrigoyuutanakata2000@gmail.com
