@@ -1,4 +1,4 @@
-# Olá, eu sou o Rodrigo Yuuta Nakata 👋
+# Olá, meu nome é Rodrigo 👋
 
 Estudante de Licenciatura em Matemática na USP, em transição para desenvolvimento e análise de dados. Trabalho com Python, Pandas e Linux, e uso minha experiência ensinando Matemática para explicar problemas com clareza e documentar bem o que construo.
 
